@@ -1,0 +1,32 @@
+{
+  "name": "call2book-api",
+  "version": "0.1.0",
+  "description": "Call2Book.AI — AI-powered voice automation for service businesses",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate:local": "wrangler d1 migrations apply call2book-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply call2book-db --remote",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@cloudflare/workerd-linux-64": "^1.20260408.1",
+    "@google/genai": "^1.1.0",
+    "drizzle-orm": "^0.39.0",
+    "hono": "^4.7.0",
+    "openai": "^4.82.0",
+    "twilio": "^5.5.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250327.0",
+    "@types/node": "^22.0.0",
+    "drizzle-kit": "^0.30.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.1.0",
+    "wrangler": "^4.10.0"
+  }
+}
